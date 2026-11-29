@@ -97,7 +97,9 @@ RUN if [ "$RAILS_ENV" = "production" ]; then \
   fi
 
 # Generate .git_sha file with current commit hash
-RUN git rev-parse HEAD > /app/.git_sha
+# Coolify builds without .git, so fall back to the commit it passes in (version info only)
+ARG SOURCE_COMMIT=unknown
+RUN git rev-parse HEAD > /app/.git_sha 2>/dev/null || echo "${SOURCE_COMMIT}" > /app/.git_sha
 
 # Remove unnecessary files
 RUN rm -rf /gems/ruby/3.4.0/cache/*.gem \
