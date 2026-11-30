@@ -5,7 +5,7 @@ x-chatwoot-env: &chatwoot-env
   NODE_ENV: production
   RAILS_ENV: production
   INSTALLATION_ENV: docker
-  FRONTEND_URL: ${SERVICE_FQDN_RAILS}
+  FRONTEND_URL: ${SERVICE_URL_RAILS}
   SECRET_KEY_BASE: ${SERVICE_PASSWORD_64_SECRETKEYBASE}
   DEFAULT_LOCALE: en
   ENABLE_ACCOUNT_SIGNUP: "false" # only the first-run onboarding can create the super admin; staff are invited
