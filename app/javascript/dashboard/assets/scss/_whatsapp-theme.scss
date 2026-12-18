@@ -1,0 +1,52 @@
+// WhatsApp look: green brand (the "blue" scale drives buttons, links and agent bubbles),
+// WhatsApp grey app background and the beige/dark chat wallpaper. Unlayered, after next-colors, so it wins.
+:root {
+  --blue-1: 248 253 251;
+  --blue-2: 240 250 246;
+  --blue-3: 224 246 237;
+  --blue-4: 207 241 228;
+  --blue-5: 186 233 215;
+  --blue-6: 160 222 199;
+  --blue-7: 125 207 179;
+  --blue-8: 72 189 154;
+  --blue-9: 0 168 132;
+  --blue-10: 0 151 119;
+  --blue-11: 0 128 105;
+  --blue-12: 11 70 57;
+  --solid-blue: 217 253 211;
+  --solid-blue-2: 240 250 246;
+  --text-blue: 7 52 43;
+  --border-blue-strong: 0 128 105;
+  --background-color: 240 242 245;
+  --wa-wallpaper: 239 234 226;
+  --wa-wallpaper-dot: 0 0 0 / 0.035;
+}
+
+.dark {
+  --blue-1: 9 20 17;
+  --blue-2: 12 27 23;
+  --blue-3: 10 46 38;
+  --blue-4: 6 61 50;
+  --blue-5: 4 74 61;
+  --blue-6: 9 89 73;
+  --blue-7: 17 107 88;
+  --blue-8: 23 128 105;
+  --blue-9: 0 168 132;
+  --blue-10: 6 207 156;
+  --blue-11: 33 192 146;
+  --blue-12: 210 245 233;
+  --solid-blue: 0 92 75;
+  --solid-blue-2: 17 27 33;
+  --text-blue: 210 245 233;
+  --border-blue-strong: 0 168 132;
+  --background-color: 17 27 33;
+  --wa-wallpaper: 11 20 26;
+  --wa-wallpaper-dot: 255 255 255 / 0.03;
+}
+
+// Chat pane wallpaper (doubled class beats the list's own bg utility).
+.conversation-panel.conversation-panel {
+  background-color: rgb(var(--wa-wallpaper));
+  background-image: radial-gradient(rgb(var(--wa-wallpaper-dot)) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
