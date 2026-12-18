@@ -10,6 +10,7 @@ import WootWizard from 'components/ui/Wizard.vue';
 import FloatingVue from 'floating-vue';
 import WootUiKit from 'dashboard/components';
 import App from 'dashboard/App.vue';
+import { initEmbedTheme } from 'dashboard/helper/embedTheme';
 import i18nMessages from 'dashboard/i18n';
 import createAxios from 'dashboard/helper/APIHelper';
 
@@ -125,5 +126,6 @@ initializeAnalyticsEvents();
 initalizeRouter();
 
 window.onload = () => {
+  initEmbedTheme();
   app.mount('#app');
 };

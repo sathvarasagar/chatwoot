@@ -2,6 +2,8 @@ import { LocalStorage } from 'shared/helpers/localStorage';
 import { LOCAL_STORAGE_KEYS } from 'dashboard/constants/localStorage';
 
 export const setColorTheme = isOSOnDarkMode => {
+  // Embedded in the AI BOS CRM: light/dark follows the CRM's theme (embedTheme.js).
+  if (window.aibosEmbedTheme) return;
   const selectedColorScheme =
     LocalStorage.get(LOCAL_STORAGE_KEYS.COLOR_SCHEME) || 'auto';
   if (

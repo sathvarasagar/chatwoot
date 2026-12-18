@@ -226,7 +226,7 @@ export const colors = {
     },
 
     black: '#000000',
-    brand: '#00A884', // WhatsApp green
+    brand: 'rgb(var(--blue-9) / <alpha-value>)', // follows the theme (WhatsApp green, or the CRM accent when embedded)
     portal: 'var(--dynamic-portal-color)',
     'portal-soft': 'var(--dynamic-portal-color-soft)',
     'portal-faint': 'var(--dynamic-portal-color-faint)',
